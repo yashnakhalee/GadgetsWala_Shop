@@ -10,6 +10,8 @@ import org.springframework.web.bind.annotation.RestController;
 import com.yash.gwshop.entity.Product;
 import com.yash.gwshop.repository.ProductRepository;
 
+import jakarta.validation.Valid;
+
 @RestController
 public class ProductController {
 	private final ProductRepository repository;
@@ -23,7 +25,7 @@ public class ProductController {
 		
 	}
 	@PostMapping("/products")
-	public Product add(@RequestBody Product product){
+	public Product add(@Valid @RequestBody Product product){
 		return repository.save(product);
 	}
 
