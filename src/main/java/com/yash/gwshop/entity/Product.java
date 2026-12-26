@@ -53,7 +53,29 @@ public class Product {
 	public Category getCategory() {
 		return category;
 	}
-	
-	
-
+   public void setName(String name) {
+	   this.name =name;
+   }
+   public void setPrice(BigDecimal price) {
+	   this.price =price;
+   }
+   public void setId(Long id) {
+	this.id = id;
+   }
+   public void setDescription(String description) {
+	this.description = description;
+   }
+   public void setBrand(String brand) {
+	this.brand = brand;
+   }
+   public void setImageUrl(String imageUrl) {
+	this.imageUrl = imageUrl;
+   }
+   public void setStock(Integer stock) {
+	this.stock = stock;
+   }
+   public void setCategory(Category category) {
+	this.category = category;
+   }
+   
 }
